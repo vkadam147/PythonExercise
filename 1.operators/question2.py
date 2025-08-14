@@ -1,6 +1,10 @@
-# a program to check if a person is eligible to vote:
-#  - Age must be 18 or above
-#  - Must be a citizen of a certain country
-#  (Use logical operators and, or, not)
+# 2. Write a program that calculates the area and perimeter of a rectangle using assignment operators (+=, -=, *= etc.) for calculations.
 
-age=int(input)
+lenght=10
+width=20
+
+area_of_rectangle=lenght*width
+print(area_of_rectangle)
+perimeter=2*(lenght + width)
+print(perimeter)
+ 
